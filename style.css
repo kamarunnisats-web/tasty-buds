@@ -1,0 +1,10 @@
+.slide img{
+    object-fit: cover;
+}
+.img-class{
+    height: 300px;
+    width: 284px;
+}
+.location{
+ display: inline-block
+}
